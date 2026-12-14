@@ -6,19 +6,20 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **3** | 1 | 2 | 0 | `2026-12-14` |
+| **4** | 1 | 3 | 0 | `2026-12-14` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (3)
+### DSA (4)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [Check if LL is palindrome or not](./DSA/Linked-List/check-if-ll-is-palindrome-or-not) | [JAVA](./DSA/Linked-List/check-if-ll-is-palindrome-or-not/solution.java) | 🟡 Medium | `Linked-List` | `2026-12-14` |
 | 0002 | [Delete the middle node in LL](./DSA/Linked-List/delete-the-middle-node-in-ll) | [JAVA](./DSA/Linked-List/delete-the-middle-node-in-ll/solution.java) | 🟡 Medium | `Linked-List` | `2026-12-13` |
 | 0003 | [Find Middle of Linked List](./DSA/Linked-List/find-middle-of-linked-list) | [Solution-2](./DSA/Linked-List/find-middle-of-linked-list/Solution-2.java) | 🟢 Easy | `Linked-List` | `2026-12-13` |
+| 0004 | [Insert node before head in Doubly Linked List](./DSA/Linked-List/insert-node-before-head-in-dll) | [JAVA](./DSA/Linked-List/insert-node-before-head-in-dll/solution.java) | 🟡 Medium | `Linked-List` | `2026-12-14` |
 
 ---
 
