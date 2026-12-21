@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **9** | 5 | 4 | 0 | `2026-12-21` |
+| **10** | 6 | 4 | 0 | `2026-12-21` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (9)
+### DSA (10)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -24,7 +24,8 @@
 | 0006 | [Find Middle of Linked List](./DSA/Linked-List/find-middle-of-linked-list) | [Solution-2](./DSA/Linked-List/find-middle-of-linked-list/Solution-2.java) | 🟢 Easy | `Linked-List` | `2026-12-13` |
 | 0007 | [Find missing number](./DSA/Arrays/find-missing-number) | [JAVA](./DSA/Arrays/find-missing-number/solution.java) | 🟢 Easy | `Arrays` | `2026-12-15` |
 | 0008 | [Insert node before head in Doubly Linked List](./DSA/Linked-List/insert-node-before-head-in-dll) | [JAVA](./DSA/Linked-List/insert-node-before-head-in-dll/solution.java) | 🟡 Medium | `Linked-List` | `2026-12-14` |
-| 0009 | [Reverse a number](./DSA/Beginner-Problems/reverse-a-number) | [JAVA](./DSA/Beginner-Problems/reverse-a-number/solution.java) | 🟡 Medium | `Beginner-Problems` | `2026-12-15` |
+| 0009 | [Palindrome Number](./DSA/Beginner-Problems/palindrome-number) | [JAVA](./DSA/Beginner-Problems/palindrome-number/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-21` |
+| 0010 | [Reverse a number](./DSA/Beginner-Problems/reverse-a-number) | [JAVA](./DSA/Beginner-Problems/reverse-a-number/solution.java) | 🟡 Medium | `Beginner-Problems` | `2026-12-15` |
 
 ---
 
