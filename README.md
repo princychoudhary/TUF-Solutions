@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **15** | 6 | 9 | 0 | `2026-12-26` |
+| **16** | 6 | 10 | 0 | `2026-12-26` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (15)
+### DSA (16)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -25,12 +25,13 @@
 | 0007 | [Factorial of a given number](./DSA/Beginner-Problems/factorial-of-a-given-number-i) | [JAVA](./DSA/Beginner-Problems/factorial-of-a-given-number-i/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-16` |
 | 0008 | [Find Middle of Linked List](./DSA/Linked-List/find-middle-of-linked-list) | [Solution-2](./DSA/Linked-List/find-middle-of-linked-list/Solution-2.java) | 🟢 Easy | `Linked-List` | `2026-12-13` |
 | 0009 | [Find missing number](./DSA/Arrays/find-missing-number) | [JAVA](./DSA/Arrays/find-missing-number/solution.java) | 🟢 Easy | `Arrays` | `2026-12-15` |
-| 0010 | [147. Implement Queue using Arrays](./DSA/Stack-Queue/implement-queue-using-arrays) | [JAVA](./DSA/Stack-Queue/implement-queue-using-arrays/solution.java) | 🟡 Medium | `Stack-Queue` | `2026-12-22` |
-| 0011 | [144. Implement Stack using Arrays](./DSA/Stack-Queue/implement-stack-using-arrays) | [JAVA](./DSA/Stack-Queue/implement-stack-using-arrays/solution.java) | 🟡 Medium | `Stack-Queue` | `2026-12-21` |
-| 0012 | [Insert node before head in Doubly Linked List](./DSA/Linked-List/insert-node-before-head-in-dll) | [JAVA](./DSA/Linked-List/insert-node-before-head-in-dll/solution.java) | 🟡 Medium | `Linked-List` | `2026-12-14` |
-| 0013 | [LCM of two numbers](./DSA/Beginner-Problems/lcm-of-two-numbers) | [JAVA](./DSA/Beginner-Problems/lcm-of-two-numbers/solution.java) | 🟡 Medium | `Beginner-Problems` | `2026-12-24` |
-| 0014 | [Palindrome Number](./DSA/Beginner-Problems/palindrome-number) | [JAVA](./DSA/Beginner-Problems/palindrome-number/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-21` |
-| 0015 | [Reverse a number](./DSA/Beginner-Problems/reverse-a-number) | [JAVA](./DSA/Beginner-Problems/reverse-a-number/solution.java) | 🟡 Medium | `Beginner-Problems` | `2026-12-15` |
+| 0010 | [Floor and Ceil in Sorted Array](./DSA/Binary-Search/floor-and-ceil-in-sorted-array) | [Solution-2](./DSA/Binary-Search/floor-and-ceil-in-sorted-array/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-26` |
+| 0011 | [147. Implement Queue using Arrays](./DSA/Stack-Queue/implement-queue-using-arrays) | [JAVA](./DSA/Stack-Queue/implement-queue-using-arrays/solution.java) | 🟡 Medium | `Stack-Queue` | `2026-12-22` |
+| 0012 | [144. Implement Stack using Arrays](./DSA/Stack-Queue/implement-stack-using-arrays) | [JAVA](./DSA/Stack-Queue/implement-stack-using-arrays/solution.java) | 🟡 Medium | `Stack-Queue` | `2026-12-21` |
+| 0013 | [Insert node before head in Doubly Linked List](./DSA/Linked-List/insert-node-before-head-in-dll) | [JAVA](./DSA/Linked-List/insert-node-before-head-in-dll/solution.java) | 🟡 Medium | `Linked-List` | `2026-12-14` |
+| 0014 | [LCM of two numbers](./DSA/Beginner-Problems/lcm-of-two-numbers) | [JAVA](./DSA/Beginner-Problems/lcm-of-two-numbers/solution.java) | 🟡 Medium | `Beginner-Problems` | `2026-12-24` |
+| 0015 | [Palindrome Number](./DSA/Beginner-Problems/palindrome-number) | [JAVA](./DSA/Beginner-Problems/palindrome-number/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-21` |
+| 0016 | [Reverse a number](./DSA/Beginner-Problems/reverse-a-number) | [JAVA](./DSA/Beginner-Problems/reverse-a-number/solution.java) | 🟡 Medium | `Beginner-Problems` | `2026-12-15` |
 
 ---
 
