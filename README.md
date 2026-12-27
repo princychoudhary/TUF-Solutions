@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **18** | 6 | 12 | 0 | `2026-12-27` |
+| **19** | 7 | 12 | 0 | `2026-12-27` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (18)
+### DSA (19)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -32,8 +32,9 @@
 | 0014 | [Insert node before head in Doubly Linked List](./DSA/Linked-List/insert-node-before-head-in-dll) | [JAVA](./DSA/Linked-List/insert-node-before-head-in-dll/solution.java) | 🟡 Medium | `Linked-List` | `2026-12-14` |
 | 0015 | [LCM of two numbers](./DSA/Beginner-Problems/lcm-of-two-numbers) | [JAVA](./DSA/Beginner-Problems/lcm-of-two-numbers/solution.java) | 🟡 Medium | `Beginner-Problems` | `2026-12-24` |
 | 0016 | [Palindrome Number](./DSA/Beginner-Problems/palindrome-number) | [JAVA](./DSA/Beginner-Problems/palindrome-number/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-21` |
-| 0017 | [Reverse a LL](./DSA/Linked-List/reverse-a-ll) | [JAVA](./DSA/Linked-List/reverse-a-ll/solution.java) | 🟡 Medium | `Linked-List` | `2026-12-27` |
-| 0018 | [Reverse a number](./DSA/Beginner-Problems/reverse-a-number) | [JAVA](./DSA/Beginner-Problems/reverse-a-number/solution.java) | 🟡 Medium | `Beginner-Problems` | `2026-12-15` |
+| 0017 | [Pattern 6](./DSA/Beginner-Problems/pattern-6) | [JAVA](./DSA/Beginner-Problems/pattern-6/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-27` |
+| 0018 | [Reverse a LL](./DSA/Linked-List/reverse-a-ll) | [JAVA](./DSA/Linked-List/reverse-a-ll/solution.java) | 🟡 Medium | `Linked-List` | `2026-12-27` |
+| 0019 | [Reverse a number](./DSA/Beginner-Problems/reverse-a-number) | [JAVA](./DSA/Beginner-Problems/reverse-a-number/solution.java) | 🟡 Medium | `Beginner-Problems` | `2026-12-15` |
 
 ---
 
