@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **28** | 13 | 15 | 0 | `2026-12-30` |
+| **29** | 13 | 16 | 0 | `2026-12-31` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (28)
+### DSA (29)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -21,29 +21,30 @@
 | 0003 | [Count number of odd digits in a number](./DSA/Beginner-Problems/count-number-of-odd-digits-in-a-number) | [JAVA](./DSA/Beginner-Problems/count-number-of-odd-digits-in-a-number/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-21` |
 | 0004 | [Count Occurrences in a Sorted Array](./DSA/Binary-Search/count-occurrences-in-a-sorted-array) | [JAVA](./DSA/Binary-Search/count-occurrences-in-a-sorted-array/solution.java) | 🟡 Medium | `Binary-Search` | `2026-12-26` |
 | 0005 | [Delete the middle node in LL](./DSA/Linked-List/delete-the-middle-node-in-ll) | [JAVA](./DSA/Linked-List/delete-the-middle-node-in-ll/solution.java) | 🟡 Medium | `Linked-List` | `2026-12-13` |
-| 0006 | [Divisors of a Number](./DSA/Beginner-Problems/divisors-of-a-number) | [JAVA](./DSA/Beginner-Problems/divisors-of-a-number/solution.java) | 🟡 Medium | `Beginner-Problems` | `2026-12-26` |
-| 0007 | [Factorial of a given number](./DSA/Beginner-Problems/factorial-of-a-given-number-i) | [JAVA](./DSA/Beginner-Problems/factorial-of-a-given-number-i/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-16` |
-| 0008 | [Find Middle of Linked List](./DSA/Linked-List/find-middle-of-linked-list) | [Solution-2](./DSA/Linked-List/find-middle-of-linked-list/Solution-2.java) | 🟢 Easy | `Linked-List` | `2026-12-13` |
-| 0009 | [Find missing number](./DSA/Arrays/find-missing-number) | [JAVA](./DSA/Arrays/find-missing-number/solution.java) | 🟢 Easy | `Arrays` | `2026-12-15` |
-| 0010 | [Find the intersection point of Y LL](./DSA/Beginner-Problems/find-the-intersection-point-of-y-ll) | [JAVA](./DSA/Beginner-Problems/find-the-intersection-point-of-y-ll/solution.java) | 🟡 Medium | `Beginner-Problems` | `2026-12-28` |
-| 0011 | [First and last occurrence](./DSA/Binary-Search/first-and-last-occurrence) | [JAVA](./DSA/Binary-Search/first-and-last-occurrence/solution.java) | 🟡 Medium | `Binary-Search` | `2026-12-27` |
-| 0012 | [Floor and Ceil in Sorted Array](./DSA/Binary-Search/floor-and-ceil-in-sorted-array) | [Solution-2](./DSA/Binary-Search/floor-and-ceil-in-sorted-array/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-26` |
-| 0013 | [147. Implement Queue using Arrays](./DSA/Stack-Queue/implement-queue-using-arrays) | [JAVA](./DSA/Stack-Queue/implement-queue-using-arrays/solution.java) | 🟡 Medium | `Stack-Queue` | `2026-12-22` |
-| 0014 | [144. Implement Stack using Arrays](./DSA/Stack-Queue/implement-stack-using-arrays) | [JAVA](./DSA/Stack-Queue/implement-stack-using-arrays/solution.java) | 🟡 Medium | `Stack-Queue` | `2026-12-21` |
-| 0015 | [Insert node before head in Doubly Linked List](./DSA/Linked-List/insert-node-before-head-in-dll) | [JAVA](./DSA/Linked-List/insert-node-before-head-in-dll/solution.java) | 🟡 Medium | `Linked-List` | `2026-12-14` |
-| 0016 | [LCM of two numbers](./DSA/Beginner-Problems/lcm-of-two-numbers) | [JAVA](./DSA/Beginner-Problems/lcm-of-two-numbers/solution.java) | 🟡 Medium | `Beginner-Problems` | `2026-12-24` |
-| 0017 | [Palindrome Number](./DSA/Beginner-Problems/palindrome-number) | [JAVA](./DSA/Beginner-Problems/palindrome-number/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-21` |
-| 0018 | [Pattern 10](./DSA/Beginner-Problems/pattern-10) | [JAVA](./DSA/Beginner-Problems/pattern-10/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-27` |
-| 0019 | [Pattern 13](./DSA/Beginner-Problems/pattern-13) | [JAVA](./DSA/Beginner-Problems/pattern-13/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-27` |
-| 0020 | [Pattern 14](./DSA/Beginner-Problems/pattern-14) | [JAVA](./DSA/Beginner-Problems/pattern-14/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-27` |
-| 0021 | [Pattern 16](./DSA/Beginner-Problems/pattern-16) | [JAVA](./DSA/Beginner-Problems/pattern-16/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-27` |
-| 0022 | [Pattern 6](./DSA/Beginner-Problems/pattern-6) | [JAVA](./DSA/Beginner-Problems/pattern-6/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-27` |
-| 0023 | [Pattern 7](./DSA/Beginner-Problems/pattern-7) | [JAVA](./DSA/Beginner-Problems/pattern-7/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-27` |
-| 0024 | [Pattern 8](./DSA/Beginner-Problems/pattern-8) | [JAVA](./DSA/Beginner-Problems/pattern-8/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-27` |
-| 0025 | [Reverse a LL](./DSA/Linked-List/reverse-a-ll) | [JAVA](./DSA/Linked-List/reverse-a-ll/solution.java) | 🟡 Medium | `Linked-List` | `2026-12-27` |
-| 0026 | [Reverse a number](./DSA/Beginner-Problems/reverse-a-number) | [JAVA](./DSA/Beginner-Problems/reverse-a-number/solution.java) | 🟡 Medium | `Beginner-Problems` | `2026-12-15` |
-| 0027 | [Reverse a Stack](./DSA/Recursion/reverse-a-stack) | [JAVA](./DSA/Recursion/reverse-a-stack/solution.java) | 🟡 Medium | `Recursion` | `2026-12-30` |
-| 0028 | [Shortest Job First](./DSA/Greedy/shortest-job-first) | [JAVA](./DSA/Greedy/shortest-job-first/solution.java) | 🟡 Medium | `Greedy` | `2026-12-28` |
+| 0006 | [901. Deletion of the head of LL](./DSA/Linked-List/deletion-of-the-head-of-ll) | [Tab1](./DSA/Linked-List/deletion-of-the-head-of-ll/Tab1.java) | 🟡 Medium | `Linked-List` | `2026-12-31` |
+| 0007 | [Divisors of a Number](./DSA/Beginner-Problems/divisors-of-a-number) | [JAVA](./DSA/Beginner-Problems/divisors-of-a-number/solution.java) | 🟡 Medium | `Beginner-Problems` | `2026-12-26` |
+| 0008 | [Factorial of a given number](./DSA/Beginner-Problems/factorial-of-a-given-number-i) | [JAVA](./DSA/Beginner-Problems/factorial-of-a-given-number-i/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-16` |
+| 0009 | [Find Middle of Linked List](./DSA/Linked-List/find-middle-of-linked-list) | [Solution-2](./DSA/Linked-List/find-middle-of-linked-list/Solution-2.java) | 🟢 Easy | `Linked-List` | `2026-12-13` |
+| 0010 | [Find missing number](./DSA/Arrays/find-missing-number) | [JAVA](./DSA/Arrays/find-missing-number/solution.java) | 🟢 Easy | `Arrays` | `2026-12-15` |
+| 0011 | [Find the intersection point of Y LL](./DSA/Beginner-Problems/find-the-intersection-point-of-y-ll) | [JAVA](./DSA/Beginner-Problems/find-the-intersection-point-of-y-ll/solution.java) | 🟡 Medium | `Beginner-Problems` | `2026-12-28` |
+| 0012 | [First and last occurrence](./DSA/Binary-Search/first-and-last-occurrence) | [JAVA](./DSA/Binary-Search/first-and-last-occurrence/solution.java) | 🟡 Medium | `Binary-Search` | `2026-12-27` |
+| 0013 | [Floor and Ceil in Sorted Array](./DSA/Binary-Search/floor-and-ceil-in-sorted-array) | [Solution-2](./DSA/Binary-Search/floor-and-ceil-in-sorted-array/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-26` |
+| 0014 | [147. Implement Queue using Arrays](./DSA/Stack-Queue/implement-queue-using-arrays) | [JAVA](./DSA/Stack-Queue/implement-queue-using-arrays/solution.java) | 🟡 Medium | `Stack-Queue` | `2026-12-22` |
+| 0015 | [144. Implement Stack using Arrays](./DSA/Stack-Queue/implement-stack-using-arrays) | [JAVA](./DSA/Stack-Queue/implement-stack-using-arrays/solution.java) | 🟡 Medium | `Stack-Queue` | `2026-12-21` |
+| 0016 | [Insert node before head in Doubly Linked List](./DSA/Linked-List/insert-node-before-head-in-dll) | [JAVA](./DSA/Linked-List/insert-node-before-head-in-dll/solution.java) | 🟡 Medium | `Linked-List` | `2026-12-14` |
+| 0017 | [LCM of two numbers](./DSA/Beginner-Problems/lcm-of-two-numbers) | [JAVA](./DSA/Beginner-Problems/lcm-of-two-numbers/solution.java) | 🟡 Medium | `Beginner-Problems` | `2026-12-24` |
+| 0018 | [Palindrome Number](./DSA/Beginner-Problems/palindrome-number) | [JAVA](./DSA/Beginner-Problems/palindrome-number/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-21` |
+| 0019 | [Pattern 10](./DSA/Beginner-Problems/pattern-10) | [JAVA](./DSA/Beginner-Problems/pattern-10/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-27` |
+| 0020 | [Pattern 13](./DSA/Beginner-Problems/pattern-13) | [JAVA](./DSA/Beginner-Problems/pattern-13/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-27` |
+| 0021 | [Pattern 14](./DSA/Beginner-Problems/pattern-14) | [JAVA](./DSA/Beginner-Problems/pattern-14/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-27` |
+| 0022 | [Pattern 16](./DSA/Beginner-Problems/pattern-16) | [JAVA](./DSA/Beginner-Problems/pattern-16/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-27` |
+| 0023 | [Pattern 6](./DSA/Beginner-Problems/pattern-6) | [JAVA](./DSA/Beginner-Problems/pattern-6/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-27` |
+| 0024 | [Pattern 7](./DSA/Beginner-Problems/pattern-7) | [JAVA](./DSA/Beginner-Problems/pattern-7/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-27` |
+| 0025 | [Pattern 8](./DSA/Beginner-Problems/pattern-8) | [JAVA](./DSA/Beginner-Problems/pattern-8/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-27` |
+| 0026 | [Reverse a LL](./DSA/Linked-List/reverse-a-ll) | [JAVA](./DSA/Linked-List/reverse-a-ll/solution.java) | 🟡 Medium | `Linked-List` | `2026-12-27` |
+| 0027 | [Reverse a number](./DSA/Beginner-Problems/reverse-a-number) | [JAVA](./DSA/Beginner-Problems/reverse-a-number/solution.java) | 🟡 Medium | `Beginner-Problems` | `2026-12-15` |
+| 0028 | [Reverse a Stack](./DSA/Recursion/reverse-a-stack) | [JAVA](./DSA/Recursion/reverse-a-stack/solution.java) | 🟡 Medium | `Recursion` | `2026-12-30` |
+| 0029 | [Shortest Job First](./DSA/Greedy/shortest-job-first) | [JAVA](./DSA/Greedy/shortest-job-first/solution.java) | 🟡 Medium | `Greedy` | `2026-12-28` |
 
 ---
 
