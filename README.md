@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **35** | 15 | 20 | 0 | `2027-01-01` |
+| **36** | 15 | 21 | 0 | `2027-01-01` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (35)
+### DSA (36)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -30,27 +30,28 @@
 | 0012 | [Find the intersection point of Y LL](./DSA/Beginner-Problems/find-the-intersection-point-of-y-ll) | [JAVA](./DSA/Beginner-Problems/find-the-intersection-point-of-y-ll/solution.java) | 🟡 Medium | `Beginner-Problems` | `2026-12-28` |
 | 0013 | [First and last occurrence](./DSA/Binary-Search/first-and-last-occurrence) | [JAVA](./DSA/Binary-Search/first-and-last-occurrence/solution.java) | 🟡 Medium | `Binary-Search` | `2026-12-27` |
 | 0014 | [Floor and Ceil in Sorted Array](./DSA/Binary-Search/floor-and-ceil-in-sorted-array) | [Solution-2](./DSA/Binary-Search/floor-and-ceil-in-sorted-array/Solution-2.java) | 🟡 Medium | `Binary-Search` | `2026-12-26` |
-| 0015 | [147. Implement Queue using Arrays](./DSA/Stack-Queue/implement-queue-using-arrays) | [JAVA](./DSA/Stack-Queue/implement-queue-using-arrays/solution.java) | 🟡 Medium | `Stack-Queue` | `2026-12-22` |
-| 0016 | [144. Implement Stack using Arrays](./DSA/Stack-Queue/implement-stack-using-arrays) | [JAVA](./DSA/Stack-Queue/implement-stack-using-arrays/solution.java) | 🟡 Medium | `Stack-Queue` | `2026-12-21` |
-| 0017 | [Insert node before head in Doubly Linked List](./DSA/Linked-List/insert-node-before-head-in-dll) | [JAVA](./DSA/Linked-List/insert-node-before-head-in-dll/solution.java) | 🟡 Medium | `Linked-List` | `2026-12-14` |
-| 0018 | [LCM of two numbers](./DSA/Beginner-Problems/lcm-of-two-numbers) | [JAVA](./DSA/Beginner-Problems/lcm-of-two-numbers/solution.java) | 🟡 Medium | `Beginner-Problems` | `2026-12-24` |
-| 0019 | [Merge Sorting](./DSA/Sorting/merge-sorting) | [JAVA](./DSA/Sorting/merge-sorting/solution.java) | 🟡 Medium | `General` | `2027-01-01` |
-| 0020 | [Palindrome Number](./DSA/Beginner-Problems/palindrome-number) | [JAVA](./DSA/Beginner-Problems/palindrome-number/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-21` |
-| 0021 | [Pattern 10](./DSA/Beginner-Problems/pattern-10) | [JAVA](./DSA/Beginner-Problems/pattern-10/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-27` |
-| 0022 | [Pattern 13](./DSA/Beginner-Problems/pattern-13) | [JAVA](./DSA/Beginner-Problems/pattern-13/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-27` |
-| 0023 | [Pattern 14](./DSA/Beginner-Problems/pattern-14) | [JAVA](./DSA/Beginner-Problems/pattern-14/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-27` |
-| 0024 | [Pattern 16](./DSA/Beginner-Problems/pattern-16) | [JAVA](./DSA/Beginner-Problems/pattern-16/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-27` |
-| 0025 | [Pattern 6](./DSA/Beginner-Problems/pattern-6) | [JAVA](./DSA/Beginner-Problems/pattern-6/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-27` |
-| 0026 | [Pattern 7](./DSA/Beginner-Problems/pattern-7) | [JAVA](./DSA/Beginner-Problems/pattern-7/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-27` |
-| 0027 | [Pattern 8](./DSA/Beginner-Problems/pattern-8) | [JAVA](./DSA/Beginner-Problems/pattern-8/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-27` |
-| 0028 | [Quick Sorting](./DSA/Sorting/quick-sorting) | [JAVA](./DSA/Sorting/quick-sorting/solution.java) | 🟡 Medium | `General` | `2027-01-01` |
-| 0029 | [Recursive Bubble Sort](./DSA/Sorting/recursive-bubble-sort) | [JAVA](./DSA/Sorting/recursive-bubble-sort/solution.java) | 🟡 Medium | `Sorting` | `2027-01-01` |
-| 0030 | [Recursive Insertion Sort](./DSA/Sorting/recursive-insertion-sort) | [JAVA](./DSA/Sorting/recursive-insertion-sort/solution.java) | 🟡 Medium | `Sorting` | `2027-01-01` |
-| 0031 | [Reverse a LL](./DSA/Linked-List/reverse-a-ll) | [JAVA](./DSA/Linked-List/reverse-a-ll/solution.java) | 🟡 Medium | `Linked-List` | `2026-12-27` |
-| 0032 | [Reverse a number](./DSA/Beginner-Problems/reverse-a-number) | [JAVA](./DSA/Beginner-Problems/reverse-a-number/solution.java) | 🟡 Medium | `Beginner-Problems` | `2026-12-15` |
-| 0033 | [Reverse a Stack](./DSA/Recursion/reverse-a-stack) | [JAVA](./DSA/Recursion/reverse-a-stack/solution.java) | 🟡 Medium | `Recursion` | `2026-12-30` |
-| 0034 | [Shortest Job First](./DSA/Greedy/shortest-job-first) | [JAVA](./DSA/Greedy/shortest-job-first/solution.java) | 🟡 Medium | `Greedy` | `2026-12-28` |
-| 0035 | [1. Two Sum](./DSA/Arrays/two-sum) | [JAVA](./DSA/Arrays/two-sum/solution.java) | 🟢 Easy | `Arrays` | `2027-01-01` |
+| 0015 | [GCD of Two Numbers](./DSA/Beginner-Problems/gcd-of-two-numbers) | [JAVA](./DSA/Beginner-Problems/gcd-of-two-numbers/solution.java) | 🟡 Medium | `Beginner-Problems` | `2027-01-01` |
+| 0016 | [147. Implement Queue using Arrays](./DSA/Stack-Queue/implement-queue-using-arrays) | [JAVA](./DSA/Stack-Queue/implement-queue-using-arrays/solution.java) | 🟡 Medium | `Stack-Queue` | `2026-12-22` |
+| 0017 | [144. Implement Stack using Arrays](./DSA/Stack-Queue/implement-stack-using-arrays) | [JAVA](./DSA/Stack-Queue/implement-stack-using-arrays/solution.java) | 🟡 Medium | `Stack-Queue` | `2026-12-21` |
+| 0018 | [Insert node before head in Doubly Linked List](./DSA/Linked-List/insert-node-before-head-in-dll) | [JAVA](./DSA/Linked-List/insert-node-before-head-in-dll/solution.java) | 🟡 Medium | `Linked-List` | `2026-12-14` |
+| 0019 | [LCM of two numbers](./DSA/Beginner-Problems/lcm-of-two-numbers) | [JAVA](./DSA/Beginner-Problems/lcm-of-two-numbers/solution.java) | 🟡 Medium | `Beginner-Problems` | `2026-12-24` |
+| 0020 | [Merge Sorting](./DSA/Sorting/merge-sorting) | [JAVA](./DSA/Sorting/merge-sorting/solution.java) | 🟡 Medium | `General` | `2027-01-01` |
+| 0021 | [Palindrome Number](./DSA/Beginner-Problems/palindrome-number) | [JAVA](./DSA/Beginner-Problems/palindrome-number/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-21` |
+| 0022 | [Pattern 10](./DSA/Beginner-Problems/pattern-10) | [JAVA](./DSA/Beginner-Problems/pattern-10/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-27` |
+| 0023 | [Pattern 13](./DSA/Beginner-Problems/pattern-13) | [JAVA](./DSA/Beginner-Problems/pattern-13/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-27` |
+| 0024 | [Pattern 14](./DSA/Beginner-Problems/pattern-14) | [JAVA](./DSA/Beginner-Problems/pattern-14/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-27` |
+| 0025 | [Pattern 16](./DSA/Beginner-Problems/pattern-16) | [JAVA](./DSA/Beginner-Problems/pattern-16/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-27` |
+| 0026 | [Pattern 6](./DSA/Beginner-Problems/pattern-6) | [JAVA](./DSA/Beginner-Problems/pattern-6/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-27` |
+| 0027 | [Pattern 7](./DSA/Beginner-Problems/pattern-7) | [JAVA](./DSA/Beginner-Problems/pattern-7/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-27` |
+| 0028 | [Pattern 8](./DSA/Beginner-Problems/pattern-8) | [JAVA](./DSA/Beginner-Problems/pattern-8/solution.java) | 🟢 Easy | `Beginner-Problems` | `2026-12-27` |
+| 0029 | [Quick Sorting](./DSA/Sorting/quick-sorting) | [JAVA](./DSA/Sorting/quick-sorting/solution.java) | 🟡 Medium | `General` | `2027-01-01` |
+| 0030 | [Recursive Bubble Sort](./DSA/Sorting/recursive-bubble-sort) | [JAVA](./DSA/Sorting/recursive-bubble-sort/solution.java) | 🟡 Medium | `Sorting` | `2027-01-01` |
+| 0031 | [Recursive Insertion Sort](./DSA/Sorting/recursive-insertion-sort) | [JAVA](./DSA/Sorting/recursive-insertion-sort/solution.java) | 🟡 Medium | `Sorting` | `2027-01-01` |
+| 0032 | [Reverse a LL](./DSA/Linked-List/reverse-a-ll) | [JAVA](./DSA/Linked-List/reverse-a-ll/solution.java) | 🟡 Medium | `Linked-List` | `2026-12-27` |
+| 0033 | [Reverse a number](./DSA/Beginner-Problems/reverse-a-number) | [JAVA](./DSA/Beginner-Problems/reverse-a-number/solution.java) | 🟡 Medium | `Beginner-Problems` | `2026-12-15` |
+| 0034 | [Reverse a Stack](./DSA/Recursion/reverse-a-stack) | [JAVA](./DSA/Recursion/reverse-a-stack/solution.java) | 🟡 Medium | `Recursion` | `2026-12-30` |
+| 0035 | [Shortest Job First](./DSA/Greedy/shortest-job-first) | [JAVA](./DSA/Greedy/shortest-job-first/solution.java) | 🟡 Medium | `Greedy` | `2026-12-28` |
+| 0036 | [1. Two Sum](./DSA/Arrays/two-sum) | [JAVA](./DSA/Arrays/two-sum/solution.java) | 🟢 Easy | `Arrays` | `2027-01-01` |
 
 ---
 
